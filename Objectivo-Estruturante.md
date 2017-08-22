@@ -1,4 +1,4 @@
-O Objectivo deste projecto eh criar um Software de stock que permita:
+#O Objectivo deste projecto eh criar um Software de stock que permita:
 
 1-Configurar ficha de artigo(Criar Artigos)
 1.1-Artigos com _**dimensoes.**_
