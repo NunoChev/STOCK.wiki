@@ -12,10 +12,15 @@
 
 **2-Documentos de Stocks**
 2.1- Entrada de stocks
+
 2.2- Saida de Stock
+
 2.3- Transferencia de Armazem
+
 2.4- Composição de Artigos
+
 2.5- Acertos(-/+)
+
 2.6- Variação do Preço de Transformação
 
 
