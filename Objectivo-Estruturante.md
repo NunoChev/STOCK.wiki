@@ -23,6 +23,15 @@
 
 2.6- Variação do Preço de Transformação
 
+**3-Documentos Internos**
+**4- Inventarios**
+4.1-Contagem Fisica
+
+**Estrutura de Artigos**
+
+**Formulas de Venda**
+
+**Relatorios**
 
 
 -
