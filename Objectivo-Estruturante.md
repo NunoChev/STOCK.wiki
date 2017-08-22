@@ -23,7 +23,9 @@
 
 2.5- Acertos(-/+)
 
-2.6- Variação do Preço de Transformação
+2.6- Variação do Preço de Transformação.
+
+2.7- Armazens e Localizaçoes
 
 **3-Documentos Internos**
 
